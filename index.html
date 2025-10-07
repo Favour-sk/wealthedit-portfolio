@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wealth Edit | Video Editor</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0a0a0a;
+      color: #f0f0f0;
+      line-height: 1.6;
+    }
+
+    /* STICKY NAVBAR */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(6px);
+      z-index: 100;
+      transition: background 0.3s ease;
+    }
+
+    .logo {
+      width: 55px;
+      height: auto;
+      border-radius: 50%;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #ff4141;
+    }
+
+    /* HERO SECTION */
+    header {
+      position: relative;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .bg-video {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+      opacity: 0.4;
+    }
+
+    .hero-content {
+      margin-top: 60px; /* offset for sticky navbar */
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      letter-spacing: 1px;
+    }
+
+    .hero-content p {
+      font-size: 1.2rem;
+      margin: 10px 0 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ff4141;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ff6868;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 80px 20px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    /* VIDEO STYLES */
+    .video-wrapper video {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+    }
+
+    .video-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .video-card {
+      background: #1a1a1a;
+      padding: 10px;
+      border-radius: 10px;
+      width: 340px;
+      text-align: center;
+    }
+
+    .video-card video {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .video-card h3 {
+      margin: 10px 0 5px;
+      color: #ff4141;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .nav-links {
+        gap: 15px;
+      }
+
+      .hero-content h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <img src="logo.jpeg" alt="Wealth Edit Logo" class="logo">
+    <div class="nav-links">
+      <a href="#reel">Reel</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header>
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="your-background-video.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+      <h1>Wealth Edit</h1>
+      <p>Creative Video Editor | Turning stories into visuals that connect</p>
+      <a href="#reel" class="btn">🎬 Watch My Reel</a>
+    </div>
+  </header>
+
+  <!-- DEMO REEL -->
+  <section id="reel">
+    <h2>Featured Demo Reel</h2>
+    <div class="video-wrapper">
+      <video controls poster="thumbnail.jpg">
+        <source src="promotion.mp4" type="video/mp4">
+      </video>
+    </div>
+    <p>A quick look at my favorite edits — from cinematic storytelling to short-form content.</p>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="video-grid">
+      <div class="video-card">
+        <video controls poster="thumb1.jpg">
+          <source src="promotion.mp4" type="video/mp4">
+        </video>
+        <h3>Project Title 1</h3>
+        <p>Social Media Ad | Color Grading & Transitions</p>
+      </div>
+
+      <div class="video-card">
+        <video controls poster="thumb2.jpg">
+          <source src="motiongraphics.mp4" type="video/mp4">
+        </video>
+        <h3>Project Title 2</h3>
+        <p>Motion Graphic | Sync & VFX</p>
+      </div>
+
+      <div class="video-card">
+        <video controls poster="thumb3.jpg">
+          <source src="project3.mp4" type="video/mp4">
+        </video>
+        <h3>Project Title 3</h3>
+        <p>YouTube Edit | Storytelling & Sound Design</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hey, I’m <strong>Wealth Ehimwenma</strong> — a designer-turned-video editor passionate about crafting visuals that move people. I specialize in editing short-form content, cinematic reels, and creative storytelling.</p>
+    <p>Tools I use: VN Editor, After Effects, CapCut Pro, Canva.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Let’s Work Together</h2>
+    <p>Ready to bring your vision to life? Reach out below 👇</p>
+    <a href="mailto:ehimwenmawealth@gmail.com" class="btn">Contact Me</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Wealth Edit | Video Editor</p>
+  </footer>
+
+</body>
+</html>
